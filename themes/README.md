@@ -2,7 +2,7 @@
 
 [← Zurück zur Übersicht](../README.md)
 
-Jedes Theme ändert das ganze Display: Schriften, Farben, Zeiger, Hintergründe. **Iris** zeigt 15 davon, **Prism** 11. Die vier zusätzlichen Iris-Themes sind zuletzt dazugekommen:
+Jedes Theme ändert das ganze Display: Schriften, Farben, Zeiger, Hintergründe. **Ziel sind 15 Themes je Gerät, drei davon gratis.** Iris hat die 15 schon, Prism baut gerade nach (Stand: 11). Die vier zuletzt dazugekommenen Iris-Themes:
 
 | Nur Iris | Charakter |
 |---|---|

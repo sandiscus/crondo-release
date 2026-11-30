@@ -24,7 +24,7 @@
 
 - **Kein Kabel zum OBD-Port.** Die Werte kommen per Bluetooth-Adapter; Strom kommt über USB aus der Radio-Buchse.
 - **Fehlercodes auf Deutsch.** Kein Zahlenraten: Klartext, lesen und direkt am Gerät löschen.
-- **Fünfzehn Themes bei Iris, elf bei Prism, acht Akzentfarben.** Das Display sieht aus, wie du willst – nicht wie ein Bastelprojekt.
+- **Bis zu 15 Themes, drei davon gratis – acht Akzentfarben.** Das Display sieht aus, wie du willst – nicht wie ein Bastelprojekt.
 
 ---
 
