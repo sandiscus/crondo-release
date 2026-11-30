@@ -24,7 +24,7 @@
 
 - **Kein Kabel zum OBD-Port.** Die Werte kommen per Bluetooth-Adapter; Strom kommt über USB aus der Radio-Buchse.
 - **Fehlercodes auf Deutsch.** Kein Zahlenraten: Klartext, lesen und direkt am Gerät löschen.
-- **Bis zu 15 Themes, drei davon gratis – acht Akzentfarben.** Das Display sieht aus, wie du willst – nicht wie ein Bastelprojekt.
+- **Bis zu 15 Themes, acht Akzentfarben.** Das Display sieht aus, wie du willst – nicht wie ein Bastelprojekt.
 
 ---
 
@@ -103,13 +103,13 @@ Die Seite **G-Meter** ist nicht ab Werk eingeschaltet: Du schaltest sie in Studi
   </tr>
 </table>
 
-Dieselben Seiten, dasselbe Verhalten, dieselben Themes – nur in einer anderen Form. Jedes Gerät bekommt sein eigenes Firmware-Paket.
+Dieselben Seiten, dasselbe Verhalten, fast dieselben Themes – Iris hat 15 Looks, Prism 11, Ziel sind 15 bei beiden. Jedes Gerät bekommt sein eigenes Firmware-Paket.
 
 ---
 
 ## Viele Themes – nicht nur eine andere Farbe
 
-Ein Theme ändert das ganze Display: Schriften, Farben, Zeiger, Hintergründe. **Minimal** ist ab Werk eingestellt und liegt immer auf dem Gerät – es ist die Rückfallebene. Dazu kommen **Classic**, **All-out**, **Bunny**, **Wings**, **Flames**, **Neon Drive**, **Heritage**, **Blueprint**, **Terrain** und **Bloom**. Was jedes Theme ausmacht, steht in [`themes/README.md`](themes/README.md).
+Ein Theme ändert das ganze Display: Schriften, Farben, Zeiger, Hintergründe. **Minimal** ist ab Werk eingestellt und liegt immer auf dem Gerät – es ist die Rückfallebene. Dazu kommen **Classic**, **All-out**, **Bunny**, **Wings**, **Flames**, **Neon Drive**, **Heritage**, **Blueprint**, **Terrain** und **Bloom** – und bei Iris zusätzlich **Hatchback**, **Waves**, **Autobahn** und **Muscle**. Was jedes Theme ausmacht, steht in [`themes/README.md`](themes/README.md).
 
 <table>
   <tr>
@@ -157,7 +157,7 @@ Dein Auto braucht eine **OBD-II-Buchse** – in der EU bei Benzinern ab Baujahr 
 | **Honda Civic Type R (FN2, 2007–2011)** | Ersteinrichtung, alle Seiten, Fehlercodes und Zeiten im Fahrbetrieb; Profil bestätigt |
 | **Hyundai ix35 2.0 4WD (2010–2015)** | Dauerbetrieb über Wochen, Profil bestätigt |
 
-Geprüft heißt: an genau diesen Autos getestet – keine Freigabe für alle Modelle. Dein Auto braucht nur die OBD-II-Buchse; was es nicht liefert, zeigt das Display als `--`. Andere Displays werden nicht unterstützt; bei Adaptern gilt Bluetooth LE und ELM327-kompatibel, sicher geprüft sind aber nur die beiden oben.
+Geprüft heißt: an genau diesen Autos getestet – keine Freigabe für alle Modelle. Andere Displays werden nicht unterstützt; bei Adaptern gilt Bluetooth LE und ELM327-kompatibel, sicher geprüft sind aber nur die beiden oben.
 
 ---
 
@@ -186,7 +186,8 @@ Geprüft heißt: an genau diesen Autos getestet – keine Freigabe für alle Mod
 |---|---|
 | `firmware/` | Firmware-Pakete je Gerät und Version, mit Changelog |
 | `themes/` | Theme-Pakete, mit Changelog |
-| `latest/profiles.zip` | alle Fahrzeugprofile in einer Datei (Studio lädt sie automatisch) |
+| `latest/profiles.zip` | alle 252 Fahrzeugprofile in einer Datei (Stand 2026-12-01); Studio lädt sie automatisch |
+| `latest/studio.json` | welche Studio-Version aktuell ist, mit Download-Verweis |
 | `studio/` | Hinweise und Changelog zu CRONDO Studio; die Setup-Datei liegt beim Release |
 
 Nimm immer das Paket, das zu deinem Gerät passt (Iris oder Prism) – ein Paket für das andere Gerät wird abgelehnt. Firmware-Pakete werden vor dem Aufspielen geprüft.
@@ -221,7 +222,6 @@ Neue Versionen erscheinen hier, ältere bleiben liegen. Du kannst also jederzeit
 | **Firmware** (Iris, Prism) | [`firmware/README.md`](firmware/README.md#changelog) |
 | **Themes** | [`themes/README.md`](themes/README.md#neu-dazu) |
 | **CRONDO Studio** | [`studio/README.md`](studio/README.md#changelog) |
-| **Fahrzeugprofile** | im Haupttext unter [Was du brauchst](#was-du-brauchst) und [Profil auswählen](#profil-auswählen) |
 
 ## Wenn etwas nicht läuft
 

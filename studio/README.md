@@ -2,12 +2,13 @@
 
 [← Zurück zur Übersicht](../README.md)
 
-CRONDO Studio richtet das Display ein: Firmware aufspielen, Fahrzeugprofil wählen, Theme setzen, Logs sichern. Den Download gibt es bei GitHub, der Link steht auf crondo.app.
+CRONDO Studio richtet das Display ein: Firmware aufspielen, Fahrzeugprofil wählen, Theme setzen, Logs sichern. Die Setup-Datei liegt unter **Releases**; den Link findest du auch auf crondo.app.
 
 ## Versionen
 
 | Version | Plattform | Datum |
 |---|---|---|
+| 0.4.0-alpha.16 | Windows 10/11, 64 Bit | 2026-11-21 |
 | 0.4.0-alpha.14 | Windows 10/11, 64 Bit | 2026-11-15 |
 
 Ältere Versionen bleiben verfügbar – der Rückweg ist derselbe wie beim Update, nur mit der älteren Datei.
