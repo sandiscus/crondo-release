@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-11-22",
+  "generated": "2026-11-30",
   "themes": [
     {
       "id": "iris_allout",
@@ -10,6 +10,15 @@
       "sha256": "07b4673e7103109ea85fc61e15309e90f85a85f8fa8c920dede4537129315094",
       "date": "2026-11-08",
       "version": "2026-11-10.1"
+    },
+    {
+      "id": "iris_autobahn",
+      "board": "iris",
+      "file": "themes/iris_autobahn.theme",
+      "bytes": 167783,
+      "sha256": "1253102822ddcd39215ee7154932e4c316b186cfe63864c079b86286a72c02b4",
+      "date": "2026-11-30",
+      "version": "2026-11-30.1"
     },
     {
       "id": "iris_bloom",
@@ -57,6 +66,15 @@
       "version": "2026-11-15.2"
     },
     {
+      "id": "iris_hatchback",
+      "board": "iris",
+      "file": "themes/iris_hatchback.theme",
+      "bytes": 578132,
+      "sha256": "b6eaae08b30cae616ad2b8c74a174ffc5b5685a2f451ceee55615237f979c22d",
+      "date": "2026-11-30",
+      "version": "2026-11-30.1"
+    },
+    {
       "id": "iris_heritage",
       "board": "iris",
       "file": "themes/iris_heritage.theme",
@@ -75,6 +93,15 @@
       "version": "2026-11-10.1"
     },
     {
+      "id": "iris_muscle",
+      "board": "iris",
+      "file": "themes/iris_muscle.theme",
+      "bytes": 662938,
+      "sha256": "6688537e7a69948a62f7500dc9a2d1575f48599bad0ebcb1b46a6b20573b1eef",
+      "date": "2026-11-30",
+      "version": "2026-11-30.1"
+    },
+    {
       "id": "iris_neon",
       "board": "iris",
       "file": "themes/iris_neon.theme",
@@ -91,6 +118,15 @@
       "sha256": "824a5c32b2a94b7b1bb5643591e3a12c54dc5768b80f0d3ffdf00237789352c4",
       "date": "2026-11-13",
       "version": "2026-11-13.1"
+    },
+    {
+      "id": "iris_waves",
+      "board": "iris",
+      "file": "themes/iris_waves.theme",
+      "bytes": 1223757,
+      "sha256": "19e604b182bc9843041b034912ca62f42b869230edcf8c77e80702a9713fab78",
+      "date": "2026-11-30",
+      "version": "2026-11-30.1"
     },
     {
       "id": "iris_wings",
