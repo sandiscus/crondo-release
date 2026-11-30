@@ -24,7 +24,7 @@
 
 - **Kein Kabel zum OBD-Port.** Die Werte kommen per Bluetooth-Adapter; Strom kommt über USB aus der Radio-Buchse.
 - **Fehlercodes auf Deutsch.** Kein Zahlenraten: Klartext, lesen und direkt am Gerät löschen.
-- **Elf Themes, acht Akzentfarben.** Das Display sieht aus, wie du willst – nicht wie ein Bastelprojekt.
+- **Fünfzehn Themes bei Iris, elf bei Prism, acht Akzentfarben.** Das Display sieht aus, wie du willst – nicht wie ein Bastelprojekt.
 
 ---
 
@@ -107,7 +107,7 @@ Dieselben Seiten, dasselbe Verhalten, dieselben Themes – nur in einer anderen 
 
 ---
 
-## Elf Themes – nicht nur eine andere Farbe
+## Viele Themes – nicht nur eine andere Farbe
 
 Ein Theme ändert das ganze Display: Schriften, Farben, Zeiger, Hintergründe. **Minimal** ist ab Werk eingestellt und liegt immer auf dem Gerät – es ist die Rückfallebene. Dazu kommen **Classic**, **All-out**, **Bunny**, **Wings**, **Flames**, **Neon Drive**, **Heritage**, **Blueprint**, **Terrain** und **Bloom**. Was jedes Theme ausmacht, steht in [`themes/README.md`](themes/README.md).
 
@@ -186,7 +186,7 @@ Geprüft heißt: an genau diesen Autos getestet – keine Freigabe für alle Mod
 |---|---|
 | `firmware/` | Firmware-Pakete je Gerät und Version, mit Changelog |
 | `themes/` | Theme-Pakete, mit Changelog |
-| `profiles/` | Fahrzeugprofile, mit Changelog |
+| `latest/profiles.zip` | alle Fahrzeugprofile in einer Datei (Studio lädt sie automatisch) |
 | `studio/` | Hinweise und Changelog zu CRONDO Studio; die Setup-Datei liegt beim Release |
 
 Nimm immer das Paket, das zu deinem Gerät passt (Iris oder Prism) – ein Paket für das andere Gerät wird abgelehnt. Firmware-Pakete werden vor dem Aufspielen geprüft.
@@ -221,7 +221,7 @@ Neue Versionen erscheinen hier, ältere bleiben liegen. Du kannst also jederzeit
 | **Firmware** (Iris, Prism) | [`firmware/README.md`](firmware/README.md#changelog) |
 | **Themes** | [`themes/README.md`](themes/README.md#neu-dazu) |
 | **CRONDO Studio** | [`studio/README.md`](studio/README.md#changelog) |
-| **Fahrzeugprofile** | [`profiles/README.md`](profiles/README.md#neu-dazu) |
+| **Fahrzeugprofile** | im Haupttext unter [Was du brauchst](#was-du-brauchst) und [Profil auswählen](#profil-auswählen) |
 
 ## Wenn etwas nicht läuft
 

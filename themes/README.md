@@ -2,7 +2,16 @@
 
 [← Zurück zur Übersicht](../README.md)
 
-Jedes Theme ändert das ganze Display: Schriften, Farben, Zeiger, Hintergründe. Elf gibt es, alle für Iris und Prism.
+Jedes Theme ändert das ganze Display: Schriften, Farben, Zeiger, Hintergründe. **Iris** zeigt 15 davon, **Prism** 11. Die vier zusätzlichen Iris-Themes sind zuletzt dazugekommen:
+
+| Nur Iris | Charakter |
+|---|---|
+| **Hatchback** | Kompaktklasse-Look, klare Zeiger |
+| **Waves** | Wellenlinien, ruhige Farben |
+| **Autobahn** | digitale Anzeige, hohe Zahlen |
+| **Muscle** | Muscle-Car: breite Bänder, kräftige Farben |
+
+`minimal` ist bei beiden Geräten ab Werk eingestellt.
 
 | Theme | Charakter |
 |---|---|
