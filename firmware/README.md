@@ -8,6 +8,7 @@ Hier liegen die Firmware-Pakete für beide Displays – **Iris** (rund, 1,46″)
 
 | Version | Iris | Prism | Datum |
 |---|---|---|---|
+| 0.4.0-alpha.17 | ✓ | ✓ | 2026-12-01 |
 | 0.4.0-alpha.16 | ✓ | – | 2026-11-16 |
 | 0.4.0-alpha.14 | ✓ | ✓ | 2026-11-13 |
 | 0.4.0-alpha.13 | ✓ | ✓ | 2026-11-12 |
@@ -33,6 +34,7 @@ Gleicher Weg wie beim Update, nur die ältere Version wählen. Deine Profile und
 
 | Version | Datum | Inhalt |
 |---|---|---|
+| 0.4.0-alpha.17 | 2026-12-01 | Sammelt alles seit alpha.16: Das G-Meter steht beim Start ruhig bei null und springt nicht mehr, die Zeiten-Seite zeigt einen km/h-Ring und lädt die Fahrwerte in vier Schritten, ein Absturz bei den Themes **All-out** und **Minimal** ist behoben. Auf dem PC meldet das Aufspielen einen belegten USB-Anschluss klar, statt mittendrin abzubrechen. Dazu vier neue Iris-Themes (Hatchback, Waves, Autobahn, Muscle) – Iris hat damit 15 Looks, Prism zieht nach. Läuft auf Iris und Prism. |
 | 0.4.0-alpha.16 | 2026-11-16 | Nur die Versionsnummer, keine Funktionsänderung. |
 | 0.4.0-alpha.14 | 2026-11-13 | Behebt blockierte Theme-Übertragungen: abgebrochene Übertragungen hinterließen Reste, die danach jedes Aufspielen scheitern ließen. Reste werden jetzt automatisch entfernt, freier Platz wird angezeigt, und Studio prüft die Größe vor dem Senden. |
 | 0.4.0-alpha.13 | 2026-11-12 | Theme-Übertragung wieder schnell: nach einer Umstellung brauchte ein großes Theme rund drei Minuten, jetzt geht es in Sekunden. |

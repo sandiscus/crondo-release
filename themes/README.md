@@ -39,5 +39,6 @@ Die Akzentfarbe (acht Farben) stellst du unabhängig vom Theme ein, am Gerät od
 
 | Datum | Was |
 |---|---|
+| 2026-11-26 | Vier neue Iris-Themes: **Hatchback**, **Waves**, **Autobahn** und **Muscle**. Iris hat damit 15 Themes, drei davon gratis; Prism zieht nach. |
 | 2026-11-13 | Sechs Dekor-Themes dazu: Flames, Neon Drive, Heritage, Blueprint, Terrain, Bloom. Das Zeigerinstrument mit Flügelmotiv heißt seitdem **Wings** (vorher Flames). |
 | 2026-11-10 | Themes kommen als eigenes Paket statt fest in der Firmware – dadurch kleinerer Speicherbedarf und Themes einzeln nachinstallierbar. |
