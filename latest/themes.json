@@ -205,9 +205,9 @@
       "board": "prism",
       "file": "themes/prism_hatchback.theme",
       "bytes": 1120811,
-      "sha256": "5b54b60b06537c71954a0b042fbdb439f1619a014e7629ad2e58daa3cd440896",
+      "sha256": "8d09b03e9b32acbb0d071debf7d933256d285b93ca11a759438658f3f2455c88",
       "date": "2026-12-01",
-      "version": "2026-12-01.1"
+      "version": "2026-12-01.2"
     },
     {
       "id": "prism_heritage",
