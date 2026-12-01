@@ -112,7 +112,7 @@ Dieselben Seiten, dasselbe Verhalten, dieselben 15 Themes. Jedes Gerät bekommt 
 Ein Theme ändert das ganze Display: Schriften, Farben, Zeiger, Hintergründe. **Minimal** ist ab Werk eingestellt und liegt immer auf dem Gerät – es ist die Rückfallebene. Dazu kommen **Classic**, **All-out**, **Bunny**, **Wings**, **Flames**, **Neon Drive**, **Heritage**, **Blueprint**, **Terrain**, **Bloom**, **Hatchback**, **Waves**, **Autobahn** und **Muscle**. Was jedes Theme ausmacht, steht in [`themes/README.md`](themes/README.md).
 
 <p align="center">
-  <img src="bilder/themes-iris.png" width="100%" alt="Alle 15 Themes auf der HUD-Seite">
+  <a href="bilder/themes-iris.png"><img src="bilder/themes-iris.png" width="100%" alt="Alle 15 Themes auf der HUD-Seite"></a>
 </p>
 
 <p align="center"><sub>Alle 15 Themes auf der HUD-Seite – Iris. Prism trägt dieselben Themes im Querformat.</sub></p>
