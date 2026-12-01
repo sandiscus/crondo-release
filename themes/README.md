@@ -2,9 +2,9 @@
 
 [← Zurück zur Übersicht](../README.md)
 
-Jedes Theme ändert das ganze Display: Schriften, Farben, Zeiger, Hintergründe. **Ziel sind 15 Themes je Gerät.** Iris hat die 15 schon, Prism baut gerade nach (Stand: 11). Die vier zuletzt dazugekommenen Iris-Themes:
+Jedes Theme ändert das ganze Display: Schriften, Farben, Zeiger, Hintergründe. **15 Themes je Gerät, bei Iris und Prism dieselben.** `minimal` ist bei beiden Geräten ab Werk eingestellt. Die vier zuletzt dazugekommenen:
 
-| Nur Iris | Charakter |
+| Neu | Charakter |
 |---|---|
 | **Hatchback** | Kompaktklasse-Look, klare Zeiger |
 | **Waves** | Wellenlinien, ruhige Farben |
@@ -39,6 +39,7 @@ Die Akzentfarbe (acht Farben) stellst du unabhängig vom Theme ein, am Gerät od
 
 | Datum | Was |
 |---|---|
-| 2026-11-26 | Vier neue Iris-Themes: **Hatchback**, **Waves**, **Autobahn** und **Muscle**. Iris hat damit 15 Themes; Prism zieht nach. |
+| 2026-12-01 | Prism hat nachgezogen: **30 Pakete** (15 Themes je Gerät), Katalog aktualisiert. Studio liefert alle Pakete mit. |
+| 2026-11-26 | Vier neue Themes: **Hatchback**, **Waves**, **Autobahn** und **Muscle** (zuerst für Iris, seit 01.12. auch für Prism). |
 | 2026-11-13 | Sechs Dekor-Themes dazu: Flames, Neon Drive, Heritage, Blueprint, Terrain, Bloom. Das Zeigerinstrument mit Flügelmotiv heißt seitdem **Wings** (vorher Flames). |
 | 2026-11-10 | Themes kommen als eigenes Paket statt fest in der Firmware – dadurch kleinerer Speicherbedarf und Themes einzeln nachinstallierbar. |

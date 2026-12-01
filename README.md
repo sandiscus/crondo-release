@@ -24,7 +24,7 @@
 
 - **Kein Kabel zum OBD-Port.** Die Werte kommen per Bluetooth-Adapter; Strom kommt über USB aus der Radio-Buchse.
 - **Fehlercodes auf Deutsch.** Kein Zahlenraten: Klartext, lesen und direkt am Gerät löschen.
-- **Bis zu 15 Themes, acht Akzentfarben.** Das Display sieht aus, wie du willst – nicht wie ein Bastelprojekt.
+- **15 Themes, acht Akzentfarben.** Das Display sieht aus, wie du willst – nicht wie ein Bastelprojekt.
 
 ---
 
@@ -103,13 +103,13 @@ Die Seite **G-Meter** ist nicht ab Werk eingeschaltet: Du schaltest sie in Studi
   </tr>
 </table>
 
-Dieselben Seiten, dasselbe Verhalten, fast dieselben Themes – Iris hat 15 Looks, Prism 11, Ziel sind 15 bei beiden. Jedes Gerät bekommt sein eigenes Firmware-Paket.
+Dieselben Seiten, dasselbe Verhalten, dieselben 15 Themes. Jedes Gerät bekommt sein eigenes Firmware-Paket.
 
 ---
 
 ## Viele Themes – nicht nur eine andere Farbe
 
-Ein Theme ändert das ganze Display: Schriften, Farben, Zeiger, Hintergründe. **Minimal** ist ab Werk eingestellt und liegt immer auf dem Gerät – es ist die Rückfallebene. Dazu kommen **Classic**, **All-out**, **Bunny**, **Wings**, **Flames**, **Neon Drive**, **Heritage**, **Blueprint**, **Terrain** und **Bloom** – und bei Iris zusätzlich **Hatchback**, **Waves**, **Autobahn** und **Muscle**. Was jedes Theme ausmacht, steht in [`themes/README.md`](themes/README.md).
+Ein Theme ändert das ganze Display: Schriften, Farben, Zeiger, Hintergründe. **Minimal** ist ab Werk eingestellt und liegt immer auf dem Gerät – es ist die Rückfallebene. Dazu kommen **Classic**, **All-out**, **Bunny**, **Wings**, **Flames**, **Neon Drive**, **Heritage**, **Blueprint**, **Terrain**, **Bloom**, **Hatchback**, **Waves**, **Autobahn** und **Muscle**. Was jedes Theme ausmacht, steht in [`themes/README.md`](themes/README.md).
 
 <table>
   <tr>
