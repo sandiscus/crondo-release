@@ -147,6 +147,15 @@
       "version": "2026-11-10.1"
     },
     {
+      "id": "prism_autobahn",
+      "board": "prism",
+      "file": "themes/prism_autobahn.theme",
+      "bytes": 1111531,
+      "sha256": "910b0c65efa4722ba1813bb9c05dbca3b72050ee16e8970683804bcd1bbde8dd",
+      "date": "2026-12-01",
+      "version": "2026-12-01.1"
+    },
+    {
       "id": "prism_bloom",
       "board": "prism",
       "file": "themes/prism_bloom.theme",
@@ -192,6 +201,15 @@
       "version": "2026-11-15.2"
     },
     {
+      "id": "prism_hatchback",
+      "board": "prism",
+      "file": "themes/prism_hatchback.theme",
+      "bytes": 1120811,
+      "sha256": "5b54b60b06537c71954a0b042fbdb439f1619a014e7629ad2e58daa3cd440896",
+      "date": "2026-12-01",
+      "version": "2026-12-01.1"
+    },
+    {
       "id": "prism_heritage",
       "board": "prism",
       "file": "themes/prism_heritage.theme",
@@ -210,6 +228,15 @@
       "version": "2026-11-10.1"
     },
     {
+      "id": "prism_muscle",
+      "board": "prism",
+      "file": "themes/prism_muscle.theme",
+      "bytes": 775777,
+      "sha256": "81684c745db6ad8b2fb1ae826d9cc16cff218405480533db571ef40e3d0cdb6a",
+      "date": "2026-12-01",
+      "version": "2026-12-01.1"
+    },
+    {
       "id": "prism_neon",
       "board": "prism",
       "file": "themes/prism_neon.theme",
@@ -226,6 +253,15 @@
       "sha256": "0e78657f5cf32fbb9ed91de6b5f69200298737f1e671ba21671085481cf29037",
       "date": "2026-11-13",
       "version": "2026-11-13.1"
+    },
+    {
+      "id": "prism_waves",
+      "board": "prism",
+      "file": "themes/prism_waves.theme",
+      "bytes": 1109522,
+      "sha256": "710bb378c4abce15fc0f60a53b079f23ce273a4141cb8432705e401b6163f758",
+      "date": "2026-12-01",
+      "version": "2026-12-01.1"
     },
     {
       "id": "prism_wings",
