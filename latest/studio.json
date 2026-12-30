@@ -1,8 +1,8 @@
 {
   "kind": "studio",
-  "version": "0.4.0-alpha.17",
-  "date": "2026-12-01",
-  "url": "https://github.com/sandiscus/crondo-release/releases/download/studio-0.4.0-alpha.17/CRONDO-Studio-0.4.0-alpha.17-Setup.exe",
-  "sha256": "67138e3ffdc2be2904d5c72bd2ed99b6ff20857dec372e6becfeb4d73ea97a44",
+  "version": "0.4.0-alpha.19",
+  "date": "2026-12-30",
+  "url": "https://github.com/sandiscus/crondo-release/releases/download/studio-0.4.0-alpha.19/CRONDO-Studio-0.4.0-alpha.19-Setup.exe",
+  "sha256": "eb79c76ec261dd53d47790a5372d448b17872d8c9b580a776223edd0cdf48f2b",
   "notes": ""
 }
