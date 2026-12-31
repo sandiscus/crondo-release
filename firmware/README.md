@@ -8,6 +8,7 @@ Hier liegen die Firmware-Pakete für beide Displays – **Iris** (rund, 1,46″)
 
 | Version | Iris | Prism | Datum |
 |---|---|---|---|
+| 0.4.0-alpha.19 | ✓ | ✓ | 2026-12-31 |
 | 0.4.0-alpha.18 | ✓ | – | 2026-12-01 |
 | 0.4.0-alpha.17 | ✓ | ✓ | 2026-12-01 |
 | 0.4.0-alpha.16 | ✓ | – | 2026-11-16 |
@@ -35,6 +36,7 @@ Gleicher Weg wie beim Update, nur die ältere Version wählen. Deine Profile und
 
 | Version | Datum | Inhalt |
 |---|---|---|
+| 0.4.0-alpha.19 | 2026-12-31 | Sammelt alles seit alpha.18: **Themes** lassen sich schneller aufspielen (die Platzprüfung läuft einmal statt nach jedem gelöschten Paket, geschrieben wird in kleineren Häppchen), und die Schriften eines Themes liegen jetzt im PSRAM – rund 200 kB mehr freier Speicher, kein Absturz mehr bei großen Themes. Wird das gerade aktive Theme gelöscht, startet das Display neu. **OBD:** Die langsamen Abfragen richten sich nach der Seite, die du gerade siehst (Zeiten, Kraftstoff) – beim Blättern muss das Display nicht mehr auf alle Werte warten. Iris und Prism teilen sich jetzt denselben Oberflächen-Code und verhalten sich damit gleich. Läuft auf Iris und Prism. |
 | 0.4.0-alpha.18 | 2026-12-01 | Ruhigere Kilometeranzeige nach einem Aussetzer: Fällt der Stecker oder die OBD-Abfrage kurz aus, geht das Display nicht mehr dauerhaft auf langsame Einzelabfragen zurück, sondern versucht die schnelle Abfrage jede Minute erneut. Die Meldung „Zündung aus“ kommt später und nur, wenn wirklich kein Wert mehr kommt – kurzzeitige Lücken lösen sie nicht mehr aus. **Nur Iris.** |
 | 0.4.0-alpha.17 | 2026-12-01 | Sammelt alles seit alpha.16: Das G-Meter steht beim Start ruhig bei null und springt nicht mehr, die Zeiten-Seite zeigt einen km/h-Ring und lädt die Fahrwerte in vier Schritten, ein Absturz bei den Themes **All-out** und **Minimal** ist behoben. Auf dem PC meldet das Aufspielen einen belegten USB-Anschluss klar, statt mittendrin abzubrechen. Dazu vier neue Iris-Themes (Hatchback, Waves, Autobahn, Muscle) – Iris hat damit 15 Looks, Prism zieht nach. Läuft auf Iris und Prism. |
 | 0.4.0-alpha.16 | 2026-11-16 | Nur die Versionsnummer, keine Funktionsänderung. |
